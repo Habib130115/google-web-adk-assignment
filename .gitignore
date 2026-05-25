@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# ADK runtime files
+.adk/
+*.db
+*.sqlite
+session.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor files
+.DS_Store
+
